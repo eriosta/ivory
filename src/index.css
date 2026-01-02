@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply font-body text-tan-800 bg-ivory-50 antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-light tracking-wide;
+  }
+  
+  ::selection {
+    @apply bg-rosegold-200 text-rosegold-900;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-3.5 
+           bg-rosegold-600 text-ivory-50 font-body text-sm tracking-widest uppercase
+           border border-rosegold-600
+           transition-all duration-500 ease-out
+           hover:bg-transparent hover:text-rosegold-700
+           focus:outline-none focus:ring-2 focus:ring-rosegold-300 focus:ring-offset-2 focus:ring-offset-ivory-50;
+  }
+  
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-8 py-3.5
+           bg-transparent text-tan-700 font-body text-sm tracking-widest uppercase
+           border border-tan-400
+           transition-all duration-500 ease-out
+           hover:bg-tan-700 hover:text-ivory-50 hover:border-tan-700
+           focus:outline-none focus:ring-2 focus:ring-tan-300 focus:ring-offset-2 focus:ring-offset-ivory-50;
+  }
+  
+  .section-heading {
+    @apply font-display text-4xl md:text-5xl lg:text-6xl font-light text-tan-800 tracking-wide;
+  }
+  
+  .section-subheading {
+    @apply font-body text-sm tracking-[0.3em] uppercase text-rosegold-600 mb-4;
+  }
+  
+  .grain-overlay {
+    @apply pointer-events-none fixed inset-0 z-50 opacity-[0.03];
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .animate-delay-100 {
+    animation-delay: 100ms;
+  }
+  
+  .animate-delay-200 {
+    animation-delay: 200ms;
+  }
+  
+  .animate-delay-300 {
+    animation-delay: 300ms;
+  }
+  
+  .animate-delay-400 {
+    animation-delay: 400ms;
+  }
+  
+  .animate-delay-500 {
+    animation-delay: 500ms;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF9EB;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4927E;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B76E79;
+}
